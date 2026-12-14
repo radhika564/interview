@@ -1,0 +1,6 @@
+{
+  "name": "InterviewPro",
+  "description": "AI-powered campus placement and interview preparation platform featuring Gemini resume analysis, adaptive aptitude tests, live WebRTC/Socket.IO group discussions, mock interviews, Chart.js analytics, and PDFKit reports.",
+  "requestFramePermissions": ["camera", "microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
